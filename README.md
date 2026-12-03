@@ -4,34 +4,22 @@
 [![rank](https://make.fun/badge/news-image-20261203/YeFeng2007/news-image-20261203/rank.svg)](https://make.fun/bounty/news-image-20261203/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=news-image-20261203)
 [![reward](https://make.fun/badge/news-image-20261203/YeFeng2007/news-image-20261203/reward.svg)](https://make.fun/bounty/news-image-20261203?utm_source=github&utm_medium=readme&utm_campaign=news-image-20261203)
 
-A single image that sums up the world news of 3 December 2026. Entry for the [news-image-20261203 bounty on make.fun](https://make.fun/bounty/news-image-20261203).
+One picture that tries to hold a whole day of world news: an entry for the [news-image-20261203 bounty on make.fun](https://make.fun/bounty/news-image-20261203).
 
-The image is `entry.png` (1024x1024), drawn in the style of a vintage
-newspaper front page: a big masthead, a headline strip, and six short
-news blocks arranged like a broadsheet.
+The picture is `entry.png`, 1024 by 1024 pixels, laid out like the front page of an old-fashioned newspaper — a bold masthead across the top, a strip of headlines, and six short news items set out as if they were columns on a broadsheet.
 
-## What happened today
+## The day in six stories
 
-- Kim Jong Un headed home after a historic state visit to China — the
-  first state visit by a North Korean leader in 44 years; Xi Jinping
-  pledged "unwavering support" and the two sides agreed to tighten ties.
-- The US Senate unanimously passed the Epstein Files Transparency Act II,
-  sending it to President Trump; victims and states can now sue for
-  withheld Epstein files.
-- India's Lok Sabha passed bills expanding parliament to 850 seats and
-  reserving 33% of seats for women.
-- Brent crude climbed above $96 a barrel on fears of shipping
-  disruption in the Strait of Hormuz.
-- A powerful winter storm brought flash floods and mudslides to
-  Southern California.
-- Warren Buffett, the Berkshire Hathaway chairman, died at 96, drawing
-  tributes from around the world.
+- After a landmark state visit to Beijing, Kim Jong Un is on his way home. It was the first time a North Korean leader had made a state visit to China in 44 years, and Xi promised his backing would not waver.
+- The Epstein Files Transparency Act II cleared the US Senate without a single dissenting vote. The House had already backed it 419 to 4, so the bill now sits on the president's desk.
+- India's parliament is set to grow to 850 seats, with a third of them set aside for women. The Lok Sabha approved the change by 363 votes.
+- Brent crude climbed past $96 as traders worried about tankers passing through the Strait of Hormuz.
+- A fierce winter storm drenched Southern California, and the downpour turned into flash flooding.
+- Warren Buffett has died at 96. The news broke on 2 December, and the tributes kept coming through the following day.
 
 ## How to run
 
-Run `node main.ts`. It copies `entry.png` to `$MAKEFUN_OUTPUT_DIR`
-(default `/output`) and prints the file's sha256 hash. Running it twice
-produces the same hash both times.
+Run `node main.ts`. It copies `entry.png` into the directory named by `$MAKEFUN_OUTPUT_DIR` (or `/output` when that variable is unset) and prints the file's sha256 digest. Run it twice and the digest comes out the same both times.
 
 ## License
 
