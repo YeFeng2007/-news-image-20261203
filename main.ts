@@ -30,6 +30,20 @@ if (original.length !== copied.length || !original.equals(copied)) {
   throw new Error("output file differs from entry.png");
 }
 
+// Enforce the competition's image limits: the copied bytes must be a
+// PNG of at most 1 MiB. Fail loudly if either check fails.
+const PNG_SIGNATURE = Buffer.from([
+  0x89, 0x50, 0x4e, 0x47, 0x0d, 0x0a, 0x1a, 0x0a,
+]);
+if (copied.length > 1048576) {
+  throw new Error(
+    `entry.png is ${copied.length} bytes, over the 1 MiB limit`,
+  );
+}
+if (copied.length < 8 || !copied.subarray(0, 8).equals(PNG_SIGNATURE)) {
+  throw new Error("entry.png does not start with the PNG signature");
+}
+
 const digest = createHash("sha256").update(copied).digest("hex");
 console.log(`Copied ${copied.length} bytes to ${dest}`);
 console.log(`sha256 ${digest}`);
